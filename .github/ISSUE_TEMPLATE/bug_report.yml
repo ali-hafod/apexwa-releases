@@ -1,0 +1,33 @@
+name: Bug Report
+description: Report an issue on ApexWA builds
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: ApexWA Version
+      placeholder: e.g. v2.1.3
+    validations:
+      required: true
+  - type: input
+    id: ios
+    attributes:
+      label: iOS Version
+      placeholder: e.g. iOS 18.2
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Install Mode
+      options:
+        - Main bundle
+        - Clone / duplicate bundle ID
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+    validations:
+      required: true
